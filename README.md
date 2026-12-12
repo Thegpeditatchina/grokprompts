@@ -1,2 +1,3 @@
-# Welcome to README! see this>
-**Exit.** *Exit.*
+# Grok 提示词 README
+注意：**本提示词以CC BY-SA 4.0开源！AI输出时会带署名！**
+后面我懒得写了awa......
